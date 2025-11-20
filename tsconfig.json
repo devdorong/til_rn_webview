@@ -5,7 +5,7 @@
     "module": "ESNext",
     "target": "ESNext",
     "lib": ["ES2021"],
-    "moduleResolution": "node",
+    // "moduleResolution": "node",
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
